@@ -1,0 +1,301 @@
+/* ==========================
+   Casa de Papel - Casino Club
+   External CSS File
+========================== */
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0b0b0b;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  margin: auto;
+  max-width: 1200px;
+}
+
+/* HEADER */
+header {
+  background: #111;
+  padding: 15px 0;
+  border-bottom: 3px solid #d4af37;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-img {
+  width: 55px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.club-name {
+  font-size: 1.7rem;
+  color: #d4af37;
+  font-weight: bold;
+}
+
+.club-sub {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* NAVIGATION */
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav a {
+  color: #d4af37;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* MOBILE MENU */
+.menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #d4af37;
+}
+
+/* HERO */
+.hero {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+  justify-content: space-between;
+}
+
+.hero-text {
+  flex: 1 1 400px;
+}
+
+.hero-text h1 {
+  font-size: 2.7rem;
+  color: #d4af37;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  max-width: 500px;
+}
+
+.hero-figure img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+}
+
+nav a {
+  color: #d4af37;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  margin: 0 15px;
+  position: relative;
+}
+
+.nav-links a:hover{
+  color: #fff;
+  background-color: #d4af37;
+  border-color: #fff;
+  transform: scale(1.05);
+}
+
+/* Ignore
+a{
+  color: #d4af37;
+  text-decoration: none;
+  transition: color 0.3s ease; 
+}
+
+a:hover{
+  color: #fff;
+}
+*/
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between buttons */
+}
+
+.nav-links a {
+  position: relative; /* required for ::after */
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #d4af37;
+  border: 2px solid #d4af37;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.nav-links a:first-child::after {
+  content: "";
+  position: absolute;
+  right: -12px; /* distance from first link */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: 24px;
+  background-color: #d4af37;
+}
+
+/* ABOUT */
+.about {
+  background: #111;
+  border-left: 3px solid #d4af37;
+  border-right: 3px solid #d4af37;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+/* MEMBERS */
+.members {
+  margin-top: 50px;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.member-card {
+  background: #1a1a1a;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+}
+
+.member-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* EVENTS */
+.event-cards {
+  margin-top: 30px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.event-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-left: 4px solid #d4af37;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.event-card:hover {
+  transform: translateX(5px);
+}
+
+.event-card h3 {
+  color: #d4af37;
+}
+
+/* GALLERY */
+.gallery-grid {
+  margin-top: 30px;
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+}
+
+/* JOIN */
+form {
+  margin-top: 25px;
+  padding: 20px;
+  background: #111;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+}
+
+form input, form textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 12px;
+}
+
+form button {
+  background: #d4af37;
+  color: #111;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 40px;
+  padding: 25px;
+  background: #1a1a1a;
+  border-top: 3px solid #d4af37;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    background: #111;
+    padding: 20px;
+    border: 2px solid #d4af37;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .menu-toggle:checked + .hamburger + nav ul {
+    display: flex;
+  }
+}
+
+@media (max-width: 850px) {
+  .nav-links a:first-child::after {
+    display: none;
+  }
+}
